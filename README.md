@@ -118,6 +118,7 @@ Free software under the GNU Affero General Public License version 3 (SPDX: `AGPL
 licence.
 
 The firmware is not part of this project and is not redistributed; you supply it from the manufacturer's
-firmware pack. Hydrasynth is a trademark of Ashun Sound Machines; this project is not affiliated with or
-endorsed by them. It is for personal and educational use, not for sale or commercial use, and its name,
-panel artwork and logo are its own.
+firmware pack, and you are responsible for having the right to use it. Hydrasynth is a trademark of Ashun
+Sound Machines; this project is not affiliated with or endorsed by them. It was made for personal and
+educational use; what you may do with it is set by the licence above, not by that intent. Its name, panel
+artwork and logo are its own.
