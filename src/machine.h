@@ -68,7 +68,7 @@ public:
         bool dspThread = false;
         // Initial system settings for a blank settings table, as (page, entry) ->
         // value of the System Setup menu (firmware 2.2.0: page 0 entry 1 Tuning in Hz,
-        // page 5 entry 1 Param RX, page 5 entry 7 PgmChgRX; see docs/hardware.md).
+        // page 5 entry 1 Param RX, page 5 entry 7 PgmChgRX; see notes/HYDRASCHMERZ/hardware.md).
         // Entries not listed start at the firmware's menu defaults.
         std::map<std::pair<int, int>, std::int16_t> systemSettings;
         // Flash contents to restore before boot (e.g. saved settings and banks), as

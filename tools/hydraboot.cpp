@@ -559,7 +559,7 @@ int main(int argc, char** argv) {
             // HYDRA_MAIN_LOG: also log main-bus accesses to modelled devices while the note plays.
             machine.bus().log().all = std::getenv("HYDRA_MAIN_LOG") != nullptr;
             // HYDRA_VOICE_DEBUG: follow each voice's amp envelope (firmware 2.2.0 addresses, see
-            // docs/hardware.md) and the per-voice amp targets the CPU hands to the DSP.
+            // notes/HYDRASCHMERZ/hardware.md) and the per-voice amp targets the CPU hands to the DSP.
             const bool voiceDebug = std::getenv("HYDRA_VOICE_DEBUG") != nullptr;
             constexpr std::uint32_t kEnvelope = 0x585080, kVoiceStride = 34472;  // voice 0's envelope 1
             if (voiceDebug && !watch) {
@@ -588,7 +588,7 @@ int main(int argc, char** argv) {
                                 c.read32(env + 4 * 17), c.read32(env + 4 * 18), c.read32(env + 4 * 19), c.read32(env + 4 * 21),
                                 c.read32(env + 4 * 22), c.read32(env + 4 * 28), c.read32(env + 4 * 23), c.read32(env + 4 * 33));
                 }
-                // Main pitch terms of each sounding voice (see docs/hardware.md, "Voice control").
+                // Main pitch terms of each sounding voice (see notes/HYDRASCHMERZ/hardware.md, "Voice control").
                 for (int v = 0; v < 8; ++v) {
                     const std::uint32_t v2 = 0x554B80 + 34472 * v, v3 = 0x58CB80 + 34472 * v;
                     if (c.read32(0x585080 + 34472 * v + 4 * 17) == 0)

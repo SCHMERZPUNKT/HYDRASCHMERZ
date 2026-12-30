@@ -5,7 +5,7 @@
 //
 // Phase A (observe): boots a blank instrument, stores a few patches over SysEx and
 //   checks where the firmware put them in flash against the layout documented in
-//   docs/hardware.md: 1762-byte records at 0x7E91E00 + 1762 * index (index = bank *
+//   notes/HYDRASCHMERZ/hardware.md: 1762-byte records at 0x7E91E00 + 1762 * index (index = bank *
 //   128 + slot, bytes 2-3 rewritten to the index) and the remaining 1024 bytes of a
 //   2.x body at 0x7920000 + 1024 * index.
 // Phase B (reproduce): builds those regions from the patch files alone, boots a

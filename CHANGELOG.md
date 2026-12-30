@@ -20,4 +20,4 @@ as the tooltip on the version label. To release: bump the version, add its entry
 - Buttons show on/off from the firmware's LEDs; pad colours and the patch ring come from the firmware.
 - The host's tempo and transport drive the synth as MIDI clock (set Clk Sync to AUTO or MIDI IN); MIDI is delivered at its place in the audio.
 - The window keeps the synth's proportions (with the piano when open); the piano scales with it.
-- Findings and tools: `docs/findings-clock-and-patch-bay.md`, `tools/synctest.cpp`, `tools/cvprobe.cpp`.
+- Findings and tools: `tools/synctest.cpp`, `tools/cvprobe.cpp`.

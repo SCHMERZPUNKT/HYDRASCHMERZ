@@ -35,7 +35,7 @@ constexpr std::uint64_t kUploadChunkGapMs = 10, kUploadControlGapMs = 60;
 // filled from flash at boot) and its current patch (the same layout; zeros
 // while no patch is loaded, as after selecting a blank slot). A body starts with
 // the version (u16), the slot index bank * 128 + slot (u16), the category and
-// the 16-character name. See docs/hardware.md, "Patches and SysEx".
+// the 16-character name. See notes/HYDRASCHMERZ/hardware.md, "Patches and SysEx".
 constexpr std::uint32_t kBankCache = 0x6C50E2, kCurrentPatch = 0xB498E2, kPatchBytes = 2786;
 constexpr std::uint32_t kPatchName = 5, kPatchNameLength = 16;
 

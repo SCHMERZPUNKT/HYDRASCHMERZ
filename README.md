@@ -42,8 +42,7 @@ only reads it. Nothing from it is copied here. See [License](#license) for the r
   ignores incoming clock. Set it to **MIDI In** or **Auto** to follow the host. USB is not modelled.
   Reaching it takes many turns of the data encoder (about 30 detents to MIDI In, about 60 to Auto).
 - **CV is drawn but not wired.** The CV/GATE jacks are on the panel; the Mod 1 / Mod 2 inputs and the
-  Pitch, Gate, Mod and Clock outputs do nothing yet. What was found out is in
-  [docs/findings-clock-and-patch-bay.md](docs/findings-clock-and-patch-bay.md).
+  Pitch, Gate, Mod and Clock outputs do nothing yet. What was found out is in the private SCHMERZPUNKT notes.
 - **Latency.** The emulator runs on its own threads, ahead of the host by the latency you pick in the top
   bar (6, 12, 23 or 46 ms; at least one host block plus about 3 ms). Output is resampled from 44.1 kHz to
   the host rate. How fast it runs depends on the machine: about three times real time on an x86-64 desktop, and
@@ -101,8 +100,7 @@ the changelog follow it. To release: bump it, add an entry to `CHANGELOG.md`, co
   PNGs, with options for window size, the piano and BROWSE clicks; `cvprobe` traces analog inputs and
   outputs. Also `emurun` (a host-like throughput and underrun test), `hydraboot` (boots the firmware from
   the command line, plays a note, writes a WAV), `panelboot`, `waverom`, `dsptest` and `armdis`.
-- `docs/hardware.md` and `docs/findings-clock-and-patch-bay.md` hold the notes on the hardware and on
-  what was measured.
+- The notes on the hardware and on what was measured are kept in the private SCHMERZPUNKT notes repository, not here.
 
 ## Lineage
 

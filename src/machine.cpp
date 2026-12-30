@@ -80,7 +80,7 @@ public:
         // for; the reference waited the full 2000 cycles per byte there, which
         // ran the panel ahead of the main CPU's clock. Without the wait the link
         // carries ~300 instead of ~180 frames per second and the main display
-        // never falls below ~17 redraws per second (see docs/hardware.md).
+        // never falls below ~17 redraws per second (see notes/HYDRASCHMERZ/hardware.md).
         // HYDRA_LINK_WAIT_REPLY=1 restores the reference's behaviour.
         static const bool waitWhileReplying = std::getenv("HYDRA_LINK_WAIT_REPLY") != nullptr;
         const bool replying = !waitWhileReplying && machine_.panel_->dma1().feeding(kPanelSpi2Dr);
