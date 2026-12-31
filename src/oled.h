@@ -9,7 +9,7 @@
 namespace hydra {
 
 // A 128x64 monochrome OLED controller with the SSD1306/SH1106 command set, as
-// on the Hydrasynth's front panel: 8 pages of 132 columns of display RAM, page
+// on the synth's front panel: 8 pages of 132 columns of display RAM, page
 // addressing by default, plus horizontal/vertical addressing, start line,
 // offset, segment remap, COM scan direction, contrast, inverse and display
 // on/off. Commands it does not render (charge pump, timing, scrolling) are

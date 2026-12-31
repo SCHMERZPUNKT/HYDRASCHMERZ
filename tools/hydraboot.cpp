@@ -1,4 +1,4 @@
-// Boots the Hydrasynth firmware on the emulated main board and reports how far
+// Boots the firmware on the emulated main board and reports how far
 // it got: stop reason, CPU state, CP15 activity and every peripheral access.
 //
 //   hydraboot <firmware.dat> [cpu ticks, 400 MHz] [--note] [--capture file] [--wav file]

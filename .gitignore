@@ -1,9 +1,8 @@
 build*/
 external/
-# ASM firmware and manuals: user-supplied, never commit
+# Manufacturer firmware and manuals: user-supplied, never commit
 *.dat
 *.pdf
 *.hydra
-Hydrasynth_Desktop_Firmware_Pack_*.zip
 __pycache__/
 *.pyc

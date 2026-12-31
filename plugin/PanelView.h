@@ -11,7 +11,7 @@
 
 class HydraProcessor;
 
-// The Hydrasynth Desktop's front panel, drawn from the emulated hardware: the
+// The synth's front panel, drawn from the emulated hardware: the
 // five displays, the buttons with their LEDs, the eight encoders with their LED
 // rings, the data encoder, the filter knobs, the arpeggiator switches and the
 // pads in their colours. Mouse and wheel operate the controls on the emulated

@@ -24,7 +24,7 @@
 
 namespace hydra {
 
-// The Hydrasynth main board around the A5 core. Address map (from the
+// The synth's main board around the A5 core. Address map (from the
 // reference plugin):
 //   0x00000000  DRAM (64 MiB), "A5 code" loaded at 0
 //   0x40000000  NOR flash window (128 MiB); "A5 code" copy at +0x20000,

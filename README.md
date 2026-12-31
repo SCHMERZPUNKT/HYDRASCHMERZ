@@ -1,12 +1,12 @@
 # HYDRASCHMERZ
 
-A VST3 / LV2 / standalone instrument that runs a Hydrasynth Desktop's own firmware on an emulated
+A VST3 / LV2 / standalone instrument that runs a hardware synthesizer's own firmware on an emulated
 board and puts its front panel on screen. Version 0.2.0 ([changelog](CHANGELOG.md)).
 
 ![The HYDRASCHMERZ panel](docs/ui.png)
 
 It is a personal, educational project, built mainly for macOS. No firmware is included: you supply
-`Hydrasynth_Desktop_Firmware_2.2.0.dat` from the manufacturer's published firmware pack, and the project
+the `.dat` firmware file (version 2.2.0) from the manufacturer's published firmware pack, and the project
 only reads it. Nothing from it is copied here. See [License](#license) for the rest.
 
 ## What you get
@@ -116,7 +116,7 @@ Free software under the GNU Affero General Public License version 3 (SPDX: `AGPL
 licence.
 
 The firmware is not part of this project and is not redistributed; you supply it from the manufacturer's
-firmware pack, and you are responsible for having the right to use it. Hydrasynth is a trademark of Ashun
-Sound Machines; this project is not affiliated with or endorsed by them. It was made for personal and
+firmware pack, and you are responsible for having the right to use it. All trademarks belong to their owners; this project is not
+affiliated with or endorsed by any manufacturer. It was made for personal and
 educational use; what you may do with it is set by the licence above, not by that intent. Its name, panel
 artwork and logo are its own.

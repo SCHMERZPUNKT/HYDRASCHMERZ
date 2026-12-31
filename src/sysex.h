@@ -5,7 +5,7 @@
 #include <string>
 #include <vector>
 
-// Hydrasynth SysEx, as used by ASM's Hydrasynth Manager.
+// The synth's SysEx, as used by the manufacturer's librarian.
 //
 // Every message is F0 00 20 2B 00 6F <base64(crc ++ payload)> F7, where crc is
 // the bit-inverted CRC-32 (IEEE) of the payload, little endian, and base64 is the
@@ -24,7 +24,7 @@ namespace hydra::sysex {
 
 std::uint32_t crc32(const std::uint8_t* data, std::size_t length);
 std::vector<std::uint8_t> encode(const std::vector<std::uint8_t>& payload);
-// The payload of a message, or nullopt if it is not a valid Hydrasynth message.
+// The payload of a message, or nullopt if it is not a valid message.
 std::optional<std::vector<std::uint8_t>> decode(const std::vector<std::uint8_t>& message);
 
 std::vector<std::vector<std::uint8_t>> patchUpload(const std::vector<std::uint8_t>& body, int bank, int slot, bool save);

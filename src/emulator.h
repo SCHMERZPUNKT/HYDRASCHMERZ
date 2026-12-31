@@ -26,7 +26,7 @@ public:
     static constexpr double kSampleRate = 44100.0;
 
     struct Config {
-        std::string firmwarePath;                     // the Hydrasynth Desktop .dat firmware pack
+        std::string firmwarePath;                     // the .dat firmware pack
         std::vector<Machine::Config::FlashBlock> flash;  // e.g. from a saved state
         std::map<std::pair<int, int>, std::int16_t> systemSettings;
         // Threads for the DSP cores (HYDRA_DSP_THREADS overrides it). Four is

@@ -16,7 +16,7 @@ struct FirmwareSection {
     std::vector<std::uint8_t> data;
 };
 
-// The Hydrasynth Desktop firmware .dat file. Layout (all little endian):
+// The firmware .dat file. Layout (all little endian):
 //   0x00  "A5Pack\0"
 //   0x07  model tag, NUL terminated ("DR" for the desktop module)
 //   ...   copyright text, zero padded up to 0x5B

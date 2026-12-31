@@ -16,7 +16,7 @@
 #include "emulator.h"
 #include "patch_library.h"
 
-// The plugin: an emulated Hydrasynth Desktop (hydra::Emulator) as an instrument.
+// The plugin: an emulated desktop synth (hydra::Emulator) as an instrument.
 // MIDI goes to the instrument's MIDI input, the host parameters are its MIDI
 // CCs (sent when the host or the editor changes them), and the 44.1 kHz output
 // is resampled to the host rate. The plugin state holds the parameters and the

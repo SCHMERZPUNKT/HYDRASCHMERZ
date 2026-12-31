@@ -3,7 +3,7 @@
 #include <array>
 #include <cstdint>
 
-// The Hydrasynth's MIDI CC assignments (its MIDI implementation chart), exposed
+// The synth's MIDI CC assignments (its MIDI implementation chart), exposed
 // to the host as automatable parameters.
 namespace ccmap {
 
