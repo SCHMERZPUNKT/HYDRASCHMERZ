@@ -57,6 +57,8 @@ private:
 
     void paintStatic(juce::Graphics& g);  // everything that never changes, cached as an image
     void paintBigKnob(juce::Graphics& g);
+    void paintRing(juce::Graphics& g);
+    void paintRingGlow(juce::Graphics& g);
     void paintDisplays(juce::Graphics& g);
     void paintButtons(juce::Graphics& g);
     void paintHeadings(juce::Graphics& g);
@@ -73,10 +75,10 @@ private:
     bool live_ = false;
     std::array<juce::Image, hydra::PanelDisplays::kCount> displays_;
     juce::Image staticLayer_;
-    // Each pad's cap, tinted by its LED colour; redone only when the colour changes.
-    std::array<juce::Image, 24> padTint_;
-    std::array<std::uint32_t, 24> padTintRgb_{};
-    float staticScale_ = 0;
+    // The render's layers scaled to the window, and the ring of the patch knob in the patch's colour.
+    juce::Image midLayer_, topLayer_, ringImage_;
+    std::array<juce::Image, 3> skinImages_;  // the patch knob's grips in the same colour
+    std::uint32_t ringRgb_ = 0;
     float bigKnobTurn_ = 0;  // degrees, for the ridged skirt of the big knob
 
     // Mouse gesture state.
