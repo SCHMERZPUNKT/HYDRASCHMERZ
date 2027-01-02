@@ -662,11 +662,8 @@ void PanelView::paintButtons(juce::Graphics& g) {
         const juce::Colour ink = white ? (lit ? juce::Colours::white : juce::Colour(0xffd9dadb)) : (lit ? juce::Colour(0xffffd796) : kOrange);
         const juce::Colour glow = white ? juce::Colour(0xffe1eeff) : juce::Colour(0xffff6b1e);
         const juce::Rectangle<float> plate = r.reduced(5, 6);
-        // The render lights the macro windows white; an unlit one is covered. Other keys glow behind their lettering when lit.
-        if (macro && !lit) {
-            g.setGradientFill(juce::ColourGradient(juce::Colour(0xff191c1f), plate.getX(), plate.getY(), juce::Colour(0xff101214), plate.getX(), plate.getBottom(), false));
-            g.fillRoundedRectangle(r.reduced(6), 1.5f);
-        } else if (lit && !macro) {
+        // The macro windows are lit white in the render, as in the design. Other keys glow behind their lettering when lit.
+        if (lit && !macro) {
             const juce::Colour tint = white ? juce::Colour(190, 205, 225) : juce::Colour(255, 96, 20);
             g.setGradientFill(juce::ColourGradient(tint.withAlpha(white ? 0.30f : 0.34f), plate.getCentreX(), plate.getCentreY(), tint.withAlpha(0.0f),
                                                    plate.getRight() - plate.getWidth() * 0.13f, plate.getCentreY(), true));
