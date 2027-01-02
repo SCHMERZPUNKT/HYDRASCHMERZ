@@ -16,8 +16,9 @@ only reads it. Nothing from it is copied here. See [License](#license) for the r
   effects behave as the firmware makes them. The plugin has 111 MIDI CC parameters and an output gain
   for automation.
 - **The front panel.** Buttons, encoders, knobs and pads are clickable (drag or scroll the knobs). The
-  five displays, button LEDs, encoder rings, pad colours and the patch ring come from the emulated
-  hardware, not from a picture. SHIFT latches on a click, and the computer's Shift key holds it while the
+  hardware is a 3D render in three layers; what changes comes from the emulated hardware and is drawn
+  between them: the five displays, button lights, encoder rings (one light per step), pad colours, the
+  patch ring, and the knob notches. SHIFT latches on a click, and the computer's Shift key holds it while the
   mouse is over the panel.
 - **A patch library.** The LIBRARY pill (or the panel's BROWSE button) opens a list of your banks with
   sources, search and favourites. SHIFT + BROWSE stars the selected patch (stored in

@@ -6,6 +6,11 @@ as the tooltip on the version label. To release: bump the version, add its entry
 
 ## Unreleased
 
+- Panel follows the design's 3D version: the hardware is a layered render (panel, what lies on it, what stands up from it) with the
+  changing parts drawn between the layers: lit encoder lights, turning knob notches, the patch knob's ring and grip in the patch's colour,
+  pads cut from the render and coloured by the firmware, macro key windows dull white when unlit and brighter with the firmware's level.
+- Research: `docs/findings-knob-pickup.md` and `tools/knobprobe.cpp` (panel knobs that do not match the loaded patch; not fixed).
+
 - Offline render (bounce, export, freeze): when the host reports non-realtime, the plugin waits for the emulator's audio instead of
   returning silence; the top bar shows "offline render". `synctest offline` checks it headless.
 
