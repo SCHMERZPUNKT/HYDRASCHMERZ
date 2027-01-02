@@ -3,6 +3,11 @@
 #include <algorithm>
 #include <cstdlib>
 
+#if defined(__APPLE__)
+#include <pthread.h>
+#include <pthread/qos.h>
+#endif
+
 #if defined(__linux__)
 #include <fstream>
 #include <string>
@@ -53,6 +58,12 @@ void initEmulatorThread(const char* name) {
             CPU_SET(cpu, &fast);
     if (CPU_COUNT(&fast) < CPU_COUNT(&allowed))
         pthread_setaffinity_np(pthread_self(), sizeof fast, &fast);
+#elif defined(__APPLE__)
+    // The emulator is a real-time job on ordinary threads. Without a quality-of-service class macOS may run them on the efficiency cores
+    // and lets other work take their turn, which shows up as dropouts whenever the host is busy.
+    pthread_setname_np(name);
+    if (!std::getenv("HYDRA_NO_QOS"))
+        pthread_set_qos_class_self_np(QOS_CLASS_USER_INTERACTIVE, 0);
 #else
     (void)name;
 #endif

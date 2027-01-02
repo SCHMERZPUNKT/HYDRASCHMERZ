@@ -9,7 +9,7 @@
 
 namespace hydra {
 
-// One payload of an ASM "A5Pack" firmware container (e.g. "A5 code", "stm32 code").
+// One payload of an "A5Pack" firmware container (e.g. "A5 code", "stm32 code").
 struct FirmwareSection {
     std::string version;  // e.g. "220"
     std::string name;

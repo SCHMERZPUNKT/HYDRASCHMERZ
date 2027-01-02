@@ -243,7 +243,7 @@ void HydraEditor::timerCallback() {
     // Only a missing firmware is worth a line; the path is the button's tooltip.
     const bool missing = !file.existsAsFile();
     firmware_.setText(!missing ? juce::String()
-                      : file == juce::File() ? juce::String("No firmware chosen: pick the Desktop 2.2.0 firmware (.dat) from the ASM firmware pack")
+                      : file == juce::File() ? juce::String("No firmware chosen: pick the firmware file (.dat) from the manufacturer's firmware pack")
                                              : "Firmware not found: " + file.getFullPathName(),
                       juce::dontSendNotification);
     chooseFirmware_.setTooltip(missing ? juce::String("Choose the firmware file") : "Firmware: " + file.getFullPathName());
@@ -252,6 +252,8 @@ void HydraEditor::timerCallback() {
     for (auto& part : parts)
         part = part.trim().substring(0, 1).toUpperCase() + part.trim().substring(1);
     status_.setText(parts.joinIntoString("     "), juce::dontSendNotification);
+    // For tracking down dropouts: how long the emulator's slowest step took (a step is normally well under 2 ms).
+    status_.setTooltip("Underruns are blocks the emulator had not finished in time (played as silence). Emulator pacing (a step over 2 ms counts as slow): " + processor_.pacingText());
 }
 
 void HydraEditor::chooseFirmware() {
