@@ -662,8 +662,13 @@ void PanelView::paintButtons(juce::Graphics& g) {
         const juce::Colour ink = white ? (lit ? juce::Colours::white : juce::Colour(0xffd9dadb)) : (lit ? juce::Colour(0xffffd796) : kOrange);
         const juce::Colour glow = white ? juce::Colour(0xffe1eeff) : juce::Colour(0xffff6b1e);
         const juce::Rectangle<float> plate = r.reduced(5, 6);
-        // The macro windows are lit white in the render, as in the design. Other keys glow behind their lettering when lit.
-        if (lit && !macro) {
+        // The macro windows are lit white in the render. Unlit (the firmware idles them near 0.05) they stay a dull white, and they brighten
+        // with the firmware's level up to full white at 1.0. Other keys glow behind their lettering when lit.
+        if (macro) {
+            const float brightness = 0.7f + 0.3f * juce::jlimit(0.0f, 1.0f, (level - 0.05f) / 0.95f);
+            g.setColour(juce::Colour(0xff101214).withAlpha(1.0f - brightness));
+            g.fillRoundedRectangle(r.reduced(6), 1.5f);
+        } else if (lit) {
             const juce::Colour tint = white ? juce::Colour(190, 205, 225) : juce::Colour(255, 96, 20);
             g.setGradientFill(juce::ColourGradient(tint.withAlpha(white ? 0.30f : 0.34f), plate.getCentreX(), plate.getCentreY(), tint.withAlpha(0.0f),
                                                    plate.getRight() - plate.getWidth() * 0.13f, plate.getCentreY(), true));
